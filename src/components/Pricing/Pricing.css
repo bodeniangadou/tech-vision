@@ -1,0 +1,76 @@
+.pricing {
+  padding: 100px 0;
+  background-color: #f8f9fa;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.pricing-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 40px 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: scale(1.03);
+}
+
+.pricing-card.featured {
+  border: 2px solid #4e6bff;
+  position: relative;
+}
+
+.pricing-card.featured::before {
+  content: "Populaire";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4e6bff;
+  color: #ffffff;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 20px 0;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #718096;
+}
+
+.pricing-features {
+  list-style: none;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.pricing-features li {
+  margin-bottom: 10px;
+  color: #718096;
+}
+
+.pricing-features li i {
+  color: #4e6bff;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .pricing-card {
+    padding: 20px;
+  }
+}
